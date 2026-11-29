@@ -35,3 +35,16 @@ From the repository root with SymPy installed:
 
 Unresolved branches and node limits are reported honestly. No exact-target
 proof or reduction is submitted from these exploratory programs.
+
+HighElevenBudgetObstruction.lean is kernel checked with the same pin and
+only the permitted axioms. It gives the general 3^12-versus-3^11 budget
+contradiction and excludes the prime seed 900981059485697 under the balance
+and 3-not-in-simple-support hypotheses. This is the one numerical seed
+below 10^15 whose successor closure survived the square/core/unique-source
+checks; it is excluded by the 3-adic budget. The other new cases beyond
+10^14 have not been certified in Lean, so no formal 10^15 bound is claimed.
+
+The recorded forest run completed normally with UNRESOLVED at global
+state 4123. The 10^18 refinement also left a numerical branch. Its prefix
+is in unresolved-prefix.json, and forest-run.log records the calculation.
+This is a clear remaining gap, not an existence example or a proof of H3.

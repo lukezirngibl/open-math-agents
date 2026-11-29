@@ -1,0 +1,451 @@
+visited 100 pending 11
+visited 200 pending 11
+budget refinement inventory 566 remaining 1 cutoff 100000000000000
+budget refinement 294 True 19
+visited 300 pending 11
+visited 400 pending 11
+budget refinement inventory 304 remaining 0 cutoff 100000000000000
+budget refinement 422 True 23
+visited 500 pending 11
+budget refinement inventory 683 remaining 1 cutoff 100000000000000
+budget refinement 535 True 271
+budget refinement inventory 121 remaining 0 cutoff 100000000000000
+budget refinement 555 True 5
+budget refinement inventory 1767 remaining 2 cutoff 100000000000000
+budget refinement 573 True 301
+budget refinement inventory 1426 remaining 1 cutoff 100000000000000
+budget refinement 585 True 493
+budget refinement inventory 180 remaining 0 cutoff 100000000000000
+budget refinement 595 True 27
+visited 600 pending 13
+budget refinement inventory 395 remaining 1 cutoff 100000000000000
+budget refinement 603 True 17
+budget refinement inventory 3821 remaining 2 cutoff 100000000000000
+budget refinement 610 True 363
+budget refinement inventory 669 remaining 1 cutoff 100000000000000
+budget refinement 685 True 131
+budget refinement inventory 80 remaining 0 cutoff 100000000000000
+budget refinement 699 True 1
+visited 700 pending 11
+budget refinement inventory 168 remaining 0 cutoff 100000000000000
+budget refinement 719 True 13
+budget refinement inventory 60 remaining 0 cutoff 100000000000000
+budget refinement 729 True 1
+budget refinement inventory 735 remaining 1 cutoff 100000000000000
+budget refinement 734 True 3
+visited 800 pending 13
+budget refinement inventory 263 remaining 0 cutoff 100000000000000
+budget refinement 843 True 29
+budget refinement inventory 90 remaining 0 cutoff 100000000000000
+budget refinement 871 True 9
+visited 900 pending 13
+budget refinement inventory 438 remaining 0 cutoff 100000000000000
+budget refinement 909 True 121
+budget refinement inventory 191 remaining 0 cutoff 100000000000000
+budget refinement 933 True 3
+budget refinement inventory 356 remaining 0 cutoff 100000000000000
+budget refinement 946 True 5
+visited 1000 pending 13
+budget refinement inventory 41 remaining 0 cutoff 100000000000000
+budget refinement 1005 True 1
+budget refinement inventory 432 remaining 0 cutoff 100000000000000
+budget refinement 1063 True 63
+budget refinement inventory 343 remaining 0 cutoff 100000000000000
+budget refinement 1094 True 1
+visited 1100 pending 11
+budget refinement inventory 206 remaining 0 cutoff 100000000000000
+budget refinement 1175 True 1
+budget refinement inventory 156 remaining 0 cutoff 100000000000000
+budget refinement 1198 True 1
+visited 1200 pending 11
+budget refinement inventory 87 remaining 0 cutoff 100000000000000
+budget refinement 1287 True 3
+visited 1300 pending 13
+budget refinement inventory 89 remaining 0 cutoff 100000000000000
+budget refinement 1343 True 3
+visited 1400 pending 13
+budget refinement inventory 1007 remaining 1 cutoff 100000000000000
+budget refinement 1407 True 5
+budget refinement inventory 475 remaining 0 cutoff 100000000000000
+budget refinement 1497 True 11
+visited 1500 pending 13
+budget refinement inventory 29 remaining 0 cutoff 100000000000000
+budget refinement 1528 True 1
+budget refinement inventory 30 remaining 0 cutoff 100000000000000
+budget refinement 1532 True 5
+budget refinement inventory 532 remaining 2 cutoff 100000000000000
+budget refinement 1537 True 1
+budget refinement inventory 80 remaining 0 cutoff 100000000000000
+budget refinement 1584 True 21
+budget refinement inventory 42 remaining 1 cutoff 100000000000000
+budget refinement 1588 True 5
+budget refinement inventory 372 remaining 1 cutoff 100000000000000
+budget refinement 1599 True 7
+visited 1600 pending 11
+budget refinement inventory 318 remaining 2 cutoff 100000000000000
+budget refinement 1626 True 65
+budget refinement inventory 246 remaining 1 cutoff 100000000000000
+budget refinement 1634 True 33
+budget refinement inventory 586 remaining 2 cutoff 100000000000000
+budget refinement 1641 True 3
+budget refinement inventory 602 remaining 1 cutoff 100000000000000
+budget refinement 1690 True 207
+budget refinement inventory 118 remaining 1 cutoff 100000000000000
+budget refinement 1698 True 1
+visited 1700 pending 13
+budget refinement inventory 88 remaining 0 cutoff 100000000000000
+budget refinement 1712 True 1
+budget refinement inventory 294 remaining 1 cutoff 100000000000000
+budget refinement 1726 True 27
+budget refinement inventory 161 remaining 0 cutoff 100000000000000
+budget refinement 1736 True 15
+budget refinement inventory 36 remaining 0 cutoff 100000000000000
+budget refinement 1742 True 1
+budget refinement inventory 579 remaining 1 cutoff 100000000000000
+budget refinement 1747 True 1
+budget refinement inventory 555 remaining 1 cutoff 100000000000000
+budget refinement 1786 True 45
+visited 1800 pending 13
+budget refinement inventory 98 remaining 0 cutoff 100000000000000
+budget refinement 1800 True 1
+budget refinement inventory 332 remaining 1 cutoff 100000000000000
+budget refinement 1816 True 9
+budget refinement inventory 184 remaining 0 cutoff 100000000000000
+budget refinement 1824 True 21
+budget refinement inventory 650 remaining 1 cutoff 100000000000000
+budget refinement 1831 True 19
+budget refinement inventory 264 remaining 0 cutoff 100000000000000
+budget refinement 1880 True 11
+visited 1900 pending 13
+budget refinement inventory 222 remaining 0 cutoff 100000000000000
+budget refinement 1909 True 1
+budget refinement inventory 1267 remaining 2 cutoff 100000000000000
+budget refinement 1944 True 165
+budget refinement inventory 211 remaining 1 cutoff 100000000000000
+budget refinement 1962 True 1
+budget refinement inventory 148 remaining 1 cutoff 100000000000000
+budget refinement 1974 True 1
+budget refinement inventory 35 remaining 0 cutoff 100000000000000
+budget refinement 1984 True 1
+budget refinement inventory 38 remaining 0 cutoff 100000000000000
+budget refinement 1992 True 1
+visited 2000 pending 13
+budget refinement inventory 436 remaining 1 cutoff 100000000000000
+budget refinement 2006 True 1
+budget refinement inventory 46 remaining 0 cutoff 100000000000000
+budget refinement 2014 True 1
+budget refinement inventory 63 remaining 0 cutoff 100000000000000
+budget refinement 2020 True 1
+budget refinement inventory 1010 remaining 2 cutoff 100000000000000
+budget refinement 2027 True 1
+budget refinement inventory 106 remaining 0 cutoff 100000000000000
+budget refinement 2062 True 1
+budget refinement inventory 35 remaining 0 cutoff 100000000000000
+budget refinement 2072 True 1
+budget refinement inventory 65 remaining 0 cutoff 100000000000000
+budget refinement 2092 True 1
+budget refinement inventory 30 remaining 0 cutoff 100000000000000
+budget refinement 2098 True 1
+visited 2100 pending 13
+budget refinement inventory 87 remaining 0 cutoff 100000000000000
+budget refinement 2109 True 1
+budget refinement inventory 123 remaining 0 cutoff 100000000000000
+budget refinement 2140 True 3
+budget refinement inventory 100 remaining 0 cutoff 100000000000000
+budget refinement 2163 True 1
+visited 2200 pending 13
+budget refinement inventory 1129 remaining 1 cutoff 100000000000000
+budget refinement 2200 True 55
+budget refinement inventory 1132 remaining 2 cutoff 100000000000000
+budget refinement 2216 True 1
+budget refinement inventory 1018 remaining 1 cutoff 100000000000000
+budget refinement 2240 True 81
+budget refinement inventory 130 remaining 0 cutoff 100000000000000
+budget refinement 2258 True 3
+budget refinement inventory 165 remaining 0 cutoff 100000000000000
+budget refinement 2278 True 11
+visited 2300 pending 13
+budget refinement inventory 258 remaining 0 cutoff 100000000000000
+budget refinement 2304 True 29
+budget refinement inventory 1029 remaining 1 cutoff 100000000000000
+BUDGET REFINE UNRESOLVED [5, 11, 19, 23, 31, 37, 43, 47, 191, 3967, 126943, 524287, 770047, 786431, 16248703, 56983477, 2079833983, 2147483647, 6189842431, 12379684861, 206158430111, 4259499997183]
+budget refinement 2325 False 167
+budget refinement inventory 6121 remaining 1 cutoff 1000000000000000000
+budget refine nodes 1000 pending 3
+extended budget refinement 2325 True 1315
+budget refinement inventory 141 remaining 0 cutoff 100000000000000
+budget refinement 2333 True 17
+budget refinement inventory 176 remaining 0 cutoff 100000000000000
+budget refinement 2339 True 9
+budget refinement inventory 3338 remaining 2 cutoff 100000000000000
+budget refine nodes 1000 pending 3
+budget refinement 2346 True 1023
+budget refinement inventory 334 remaining 1 cutoff 100000000000000
+BUDGET REFINE UNRESOLVED [5, 11, 19, 23, 31, 37, 43, 47, 191, 3967, 126943, 524287, 786431, 825883, 9437171, 16248703, 2147483647, 9663663103, 158913486847, 11819749993087]
+budget refinement 2353 False 135
+budget refinement inventory 1465 remaining 1 cutoff 1000000000000000000
+extended budget refinement 2353 True 219
+budget refinement inventory 85 remaining 0 cutoff 100000000000000
+budget refinement 2365 True 15
+budget refinement inventory 2767 remaining 1 cutoff 100000000000000
+budget refinement 2370 True 391
+budget refinement inventory 893 remaining 2 cutoff 100000000000000
+budget refinement 2376 True 13
+budget refinement inventory 268 remaining 0 cutoff 100000000000000
+budget refinement 2386 True 33
+budget refinement inventory 359 remaining 0 cutoff 100000000000000
+budget refinement 2396 True 25
+visited 2400 pending 13
+budget refinement inventory 309 remaining 1 cutoff 100000000000000
+budget refinement 2404 True 1
+budget refinement inventory 6694 remaining 2 cutoff 100000000000000
+budget refinement 2409 True 209
+budget refinement inventory 239 remaining 1 cutoff 100000000000000
+budget refinement 2422 True 1
+budget refinement inventory 133 remaining 0 cutoff 100000000000000
+budget refinement 2440 True 3
+budget refinement inventory 145 remaining 0 cutoff 100000000000000
+budget refinement 2461 True 39
+budget refinement inventory 544 remaining 1 cutoff 100000000000000
+budget refinement 2470 True 1
+budget refinement inventory 69 remaining 0 cutoff 100000000000000
+budget refinement 2475 True 37
+budget refinement inventory 247 remaining 0 cutoff 100000000000000
+budget refinement 2488 True 3
+budget refinement inventory 162 remaining 1 cutoff 100000000000000
+budget refinement 2492 True 1
+visited 2500 pending 13
+budget refinement inventory 54 remaining 0 cutoff 100000000000000
+budget refinement 2502 True 1
+budget refinement inventory 967 remaining 1 cutoff 100000000000000
+budget refinement 2507 True 1
+budget refinement inventory 47 remaining 0 cutoff 100000000000000
+budget refinement 2520 True 1
+budget refinement inventory 421 remaining 1 cutoff 100000000000000
+budget refinement 2532 True 1
+budget refinement inventory 75 remaining 0 cutoff 100000000000000
+budget refinement 2538 True 1
+budget refinement inventory 884 remaining 2 cutoff 100000000000000
+budget refinement 2543 True 1
+budget refinement inventory 141 remaining 0 cutoff 100000000000000
+budget refinement 2563 True 1
+budget refinement inventory 465 remaining 1 cutoff 100000000000000
+budget refinement 2570 True 1
+budget refinement inventory 241 remaining 0 cutoff 100000000000000
+budget refinement 2580 True 9
+budget refinement inventory 880 remaining 1 cutoff 100000000000000
+budget refinement 2589 True 5
+visited 2600 pending 13
+budget refinement inventory 84 remaining 0 cutoff 100000000000000
+budget refinement 2604 True 1
+budget refinement inventory 104 remaining 0 cutoff 100000000000000
+budget refinement 2613 True 1
+budget refinement inventory 90 remaining 0 cutoff 100000000000000
+budget refinement 2630 True 1
+budget refinement inventory 123 remaining 0 cutoff 100000000000000
+budget refinement 2639 True 3
+budget refinement inventory 108 remaining 0 cutoff 100000000000000
+budget refinement 2660 True 1
+budget refinement inventory 42 remaining 0 cutoff 100000000000000
+budget refinement 2668 True 1
+budget refinement inventory 195 remaining 0 cutoff 100000000000000
+budget refinement 2681 True 1
+visited 2700 pending 13
+budget refinement inventory 1087 remaining 1 cutoff 100000000000000
+budget refinement 2702 True 1
+budget refinement inventory 120 remaining 0 cutoff 100000000000000
+budget refinement 2710 True 1
+budget refinement inventory 162 remaining 0 cutoff 100000000000000
+budget refinement 2716 True 1
+budget refinement inventory 2467 remaining 2 cutoff 100000000000000
+budget refinement 2723 True 1
+budget refinement inventory 282 remaining 1 cutoff 100000000000000
+budget refinement 2730 True 1
+budget refinement inventory 74 remaining 0 cutoff 100000000000000
+budget refinement 2742 True 1
+budget refinement inventory 2203 remaining 1 cutoff 100000000000000
+budget refinement 2747 True 5
+budget refinement inventory 577 remaining 2 cutoff 100000000000000
+budget refinement 2753 True 1
+budget refinement inventory 189 remaining 0 cutoff 100000000000000
+budget refinement 2763 True 3
+budget refinement inventory 278 remaining 0 cutoff 100000000000000
+budget refinement 2773 True 3
+budget refinement inventory 186 remaining 1 cutoff 100000000000000
+budget refinement 2781 True 1
+budget refinement inventory 5273 remaining 2 cutoff 100000000000000
+budget refinement 2786 True 7
+visited 2800 pending 11
+budget refinement inventory 773 remaining 1 cutoff 100000000000000
+budget refinement 2869 True 125
+visited 2900 pending 13
+budget refinement inventory 185 remaining 0 cutoff 100000000000000
+budget refinement 2923 True 35
+budget refinement inventory 173 remaining 0 cutoff 100000000000000
+budget refinement 2981 True 9
+visited 3000 pending 13
+budget refinement inventory 307 remaining 0 cutoff 100000000000000
+budget refinement 3046 True 21
+budget refinement inventory 122 remaining 0 cutoff 100000000000000
+budget refinement 3058 True 7
+budget refinement inventory 1961 remaining 1 cutoff 100000000000000
+budget refinement 3065 True 87
+visited 3100 pending 13
+budget refinement inventory 345 remaining 0 cutoff 100000000000000
+budget refinement 3150 True 145
+budget refinement inventory 108 remaining 0 cutoff 100000000000000
+budget refinement 3160 True 5
+budget refinement inventory 852 remaining 0 cutoff 100000000000000
+budget refinement 3177 True 121
+visited 3200 pending 13
+budget refinement inventory 336 remaining 1 cutoff 100000000000000
+budget refinement 3210 True 105
+budget refinement inventory 54 remaining 0 cutoff 100000000000000
+budget refinement 3216 True 9
+budget refinement inventory 59 remaining 0 cutoff 100000000000000
+budget refinement 3220 True 15
+budget refinement inventory 1049 remaining 2 cutoff 100000000000000
+budget refinement 3225 True 3
+budget refinement inventory 357 remaining 1 cutoff 100000000000000
+budget refinement 3268 True 187
+budget refinement inventory 161 remaining 0 cutoff 100000000000000
+budget refinement 3282 True 17
+budget refinement inventory 105 remaining 1 cutoff 100000000000000
+budget refinement 3286 True 13
+budget refinement inventory 814 remaining 1 cutoff 100000000000000
+budget refinement 3297 True 35
+visited 3300 pending 13
+budget refinement inventory 477 remaining 2 cutoff 100000000000000
+budget refinement 3324 True 125
+budget refinement inventory 406 remaining 1 cutoff 100000000000000
+budget refinement 3332 True 31
+budget refinement inventory 1043 remaining 2 cutoff 100000000000000
+budget refinement 3339 True 77
+budget refinement inventory 128 remaining 1 cutoff 100000000000000
+budget refinement 3370 True 5
+visited 3400 pending 13
+budget refinement inventory 1033 remaining 1 cutoff 100000000000000
+budget refinement 3402 True 707
+budget refinement inventory 224 remaining 1 cutoff 100000000000000
+budget refinement 3412 True 1
+budget refinement inventory 130 remaining 0 cutoff 100000000000000
+budget refinement 3428 True 11
+budget refinement inventory 610 remaining 1 cutoff 100000000000000
+budget refinement 3444 True 115
+budget refinement inventory 293 remaining 0 cutoff 100000000000000
+budget refinement 3456 True 37
+budget refinement inventory 148 remaining 0 cutoff 100000000000000
+budget refinement 3464 True 1
+budget refinement inventory 59 remaining 0 cutoff 100000000000000
+budget refinement 3468 True 9
+budget refinement inventory 1144 remaining 1 cutoff 100000000000000
+budget refinement 3473 True 45
+budget refinement inventory 166 remaining 1 cutoff 100000000000000
+budget refinement 3494 True 3
+visited 3500 pending 13
+budget refinement inventory 988 remaining 1 cutoff 100000000000000
+budget refinement 3526 True 491
+budget refinement inventory 137 remaining 0 cutoff 100000000000000
+budget refinement 3542 True 19
+budget refinement inventory 36 remaining 0 cutoff 100000000000000
+budget refinement 3559 True 5
+budget refinement inventory 604 remaining 1 cutoff 100000000000000
+budget refinement 3564 True 113
+budget refinement inventory 288 remaining 0 cutoff 100000000000000
+budget refinement 3574 True 117
+budget refinement inventory 114 remaining 0 cutoff 100000000000000
+budget refinement 3582 True 9
+budget refinement inventory 1113 remaining 1 cutoff 100000000000000
+budget refinement 3589 True 107
+visited 3600 pending 13
+budget refinement inventory 464 remaining 0 cutoff 100000000000000
+budget refinement 3640 True 155
+budget refinement inventory 432 remaining 0 cutoff 100000000000000
+budget refinement 3671 True 3
+visited 3700 pending 13
+budget refinement inventory 2405 remaining 2 cutoff 100000000000000
+BUDGET REFINE UNRESOLVED [5, 11, 19, 23, 31, 37, 43, 47, 191, 3967, 131071, 445183, 524287, 2031103, 16248823, 18874367, 33640447, 67280893, 2147483647, 3086984191, 19327351807, 137791268863]
+budget refinement 3706 False 822
+budget refinement inventory 16016 remaining 2 cutoff 1000000000000000000
+budget refine nodes 1000 pending 1
+budget refine nodes 2000 pending 3
+extended budget refinement 3706 True 2423
+budget refinement inventory 476 remaining 1 cutoff 100000000000000
+budget refinement 3724 True 117
+budget refinement inventory 386 remaining 1 cutoff 100000000000000
+budget refinement 3736 True 37
+budget refinement inventory 73 remaining 0 cutoff 100000000000000
+budget refinement 3746 True 11
+budget refinement inventory 61 remaining 0 cutoff 100000000000000
+budget refinement 3754 True 1
+budget refinement inventory 944 remaining 1 cutoff 100000000000000
+budget refinement 3768 True 33
+budget refinement inventory 97 remaining 0 cutoff 100000000000000
+budget refinement 3776 True 1
+budget refinement inventory 137 remaining 0 cutoff 100000000000000
+budget refinement 3782 True 1
+budget refinement inventory 2089 remaining 2 cutoff 100000000000000
+budget refinement 3789 True 1
+visited 3800 pending 13
+budget refinement inventory 199 remaining 0 cutoff 100000000000000
+budget refinement 3824 True 19
+budget refinement inventory 65 remaining 0 cutoff 100000000000000
+budget refinement 3834 True 9
+budget refinement inventory 121 remaining 0 cutoff 100000000000000
+budget refinement 3854 True 1
+budget refinement inventory 45 remaining 0 cutoff 100000000000000
+budget refinement 3860 True 1
+budget refinement inventory 173 remaining 0 cutoff 100000000000000
+budget refinement 3871 True 1
+visited 3900 pending 13
+budget refinement inventory 236 remaining 0 cutoff 100000000000000
+budget refinement 3902 True 89
+budget refinement inventory 207 remaining 0 cutoff 100000000000000
+budget refinement 3925 True 1
+budget refinement inventory 2202 remaining 1 cutoff 100000000000000
+BUDGET REFINE UNRESOLVED [5, 11, 19, 23, 31, 37, 43, 47, 191, 3967, 131071, 524287, 528383, 1048573, 20478463, 519962623, 2147477503, 2147483647, 2621243263, 4159700983, 51539607551, 1099503239167, 1640672812291, 85892899241983]
+budget refinement 3964 False 176
+budget refinement inventory 14855 remaining 1 cutoff 1000000000000000000
+budget refine nodes 1000 pending 5
+budget refine nodes 2000 pending 5
+budget refine nodes 3000 pending 7
+budget refine nodes 4000 pending 9
+budget refine nodes 5000 pending 7
+extended budget refinement 3964 True 5333
+budget refinement inventory 2222 remaining 2 cutoff 100000000000000
+BUDGET REFINE UNRESOLVED [5, 11, 19, 23, 31, 37, 43, 47, 191, 3967, 131071, 524287, 553471, 1048573, 8454143, 67108351, 310377607, 805300211, 2147483647, 2146405457983, 74285620133887, 78751918234111]
+budget refinement 3982 False 536
+budget refinement inventory 15241 remaining 2 cutoff 1000000000000000000
+budget refine nodes 1000 pending 7
+budget refine nodes 2000 pending 7
+extended budget refinement 3982 True 2311
+visited 4000 pending 13
+budget refinement inventory 2014 remaining 1 cutoff 100000000000000
+BUDGET REFINE UNRESOLVED [5, 11, 19, 23, 31, 37, 43, 47, 191, 3967, 131071, 524287, 565247, 1048573, 6291437, 67108351, 529793023, 76954468351, 148176109567, 615635746807, 1649262460927, 2199006445567]
+budget refinement 4008 False 162
+budget refinement inventory 13152 remaining 1 cutoff 1000000000000000000
+budget refine nodes 1000 pending 5
+budget refine nodes 2000 pending 3
+extended budget refinement 4008 True 2031
+budget refinement inventory 256 remaining 0 cutoff 100000000000000
+budget refinement 4028 True 39
+budget refinement inventory 109 remaining 0 cutoff 100000000000000
+budget refinement 4047 True 119
+budget refinement inventory 275 remaining 0 cutoff 100000000000000
+budget refinement 4058 True 51
+budget refinement inventory 188 remaining 0 cutoff 100000000000000
+budget refinement 4079 True 23
+budget refinement inventory 63 remaining 0 cutoff 100000000000000
+budget refinement 4087 True 7
+visited 4100 pending 13
+budget refinement inventory 458 remaining 0 cutoff 100000000000000
+budget refinement 4100 True 67
+budget refinement inventory 1950 remaining 1 cutoff 100000000000000
+BUDGET REFINE UNRESOLVED [5, 11, 19, 23, 31, 37, 43, 47, 191, 3967, 131071, 524287, 770047, 786431, 3145721, 115785727, 1039917313, 1133509183, 97481789737, 19791140094007]
+budget refinement 4123 False 135
+budget refinement inventory 12729 remaining 1 cutoff 1000000000000000000
+budget refine nodes 1000 pending 7
+BUDGET REFINE UNRESOLVED [5, 11, 19, 23, 31, 37, 43, 47, 191, 3967, 131071, 524287, 770047, 786431, 4194271, 16777183, 33554167, 1862268607, 59592595423, 1592895995903, 1614905606143, 6562658198527, 545219256000511, 417568127949996031, 499898922706141183]
+extended budget refinement 4123 False 1656
+UNRESOLVED 4123 included [5, 11, 19, 23, 31, 37, 43, 47, 191, 3967, 131071, 524287, 770047, 786431] mass/upper/budget (Fraction(20769187434139310514121985316880384, 10384597127193274215803128663947321), Fraction(1926173344768983206238337277517425103255299151362592678091190543839, 963068991224118263324468983187727885274982679319603140624384000000), 1)
+cutoff 1000000 vertices 11968
