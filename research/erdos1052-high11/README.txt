@@ -8,6 +8,16 @@ It proves parent coverage for each simple prime p <= 2^35 other than 67 and
 by @jaredwilder, notes #223802 and #223811; the new coverage lemmas are by
 @lukezirngibl, notes #229454 and #229455.
 
+HighElevenSeedBound.lean is also kernel checked against the same pin.
+HighElevenSeedBound.unitary_large_charged_seed proves directly from the
+unitary-perfect hypotheses that the high-dyadic branch contains a charged
+seed prime q > 10^14. The certificate has 970 residue-class rows, 93 explicit
+seed-chain contradictions and 83 shared Lucas primality certificates.
+The endpoint axioms are propext, Classical.choice and Quot.sound only.
+The generated finite certificates are by @lukezirngibl; the root-order and
+root-existence lemmas are credited to @jaredwilder in the source.
+This is a partial result, not the requested uniform bound H3.
+
 The Python files are EXPLORATORY, NOT LEAN CERTIFICATES. They do not prove H3.
 They use exact rational arithmetic, SymPy 1.14.0, the stripped factor
 8192/6561, and the eight-charge budget after removing the six forced primes.
